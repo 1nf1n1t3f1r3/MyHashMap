@@ -82,8 +82,6 @@ class HashMap
 
   # Remove a key-value pair by key. Return the removed value or nil
   def remove(key)
-    # TODO: implement remove logic
-    #
     # Step 1: Compute bucket index
     index = hash(key) % @capacity
     bucket = @buckets[index]
@@ -152,3 +150,40 @@ class HashMap
     end
   end
 end
+
+# # Copy Paste?
+# class HashSet
+#   def initialize
+#     @map = HashMap.new
+#   end
+
+#   # Add a key to the set
+#   def add(key)
+#     @map.set(key, true)  # value is just a placeholder
+#   end
+
+#   # Remove a key from the set
+#   def remove(key)
+#     @map.remove(key)
+#   end
+
+#   # Check if a key exists in the set
+#   def has?(key)
+#     @map.has?(key)
+#   end
+
+#   # Return an array of all keys in the set
+#   def keys
+#     @map.keys
+#   end
+
+#   # Return the number of keys in the set
+#   def length
+#     @map.length
+#   end
+
+#   # Clear the set
+#   def clear
+#     @map.clear
+#   end
+# end
